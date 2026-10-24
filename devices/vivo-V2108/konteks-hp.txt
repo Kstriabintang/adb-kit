@@ -31,4 +31,4 @@ BATASAN YANG TIDAK BISA DIPERBAIKI
 PERAWATAN
 - Setelah reboot, sebagian setelan dikembalikan sistem (Netflix terpasang lagi,
   telemetri hidup, akses notifikasi vivo Push kembali).
-- Perbaikannya: jalankan apply-all.sh di MacBook (folder "MY GITHUB/VIVO V21").
+- Perbaikannya: jalankan apply-all.sh di MacBook (folder "MY GITHUB/CLEAN DEVICE").

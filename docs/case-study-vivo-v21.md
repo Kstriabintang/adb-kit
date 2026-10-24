@@ -1121,7 +1121,7 @@ ringkasan padat perangkat: spesifikasi, apa yang sudah dioptimasi, batasan yang 
 bisa diperbaiki, dan cara perawatan.
 
 Tersimpan di:
-- MacBook: `MY GITHUB/VIVO V21/konteks-hp.txt`
+- MacBook: `MY GITHUB/CLEAN DEVICE/konteks-hp.txt`
 - HP: `/sdcard/Documents/konteks-hp.txt`
 
 Tempelkan isinya ke **System Prompt** di PocketPal agar AI lokal memahami perangkat ini

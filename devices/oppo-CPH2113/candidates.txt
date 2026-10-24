@@ -1,0 +1,6 @@
+com.facebook.appmanager
+com.facebook.services
+com.facebook.system
+com.netflix.mediaclient
+com.netflix.partner.activation
+com.wapi.wapicertmanage

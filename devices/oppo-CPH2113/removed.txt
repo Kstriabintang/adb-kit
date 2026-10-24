@@ -1,0 +1,17 @@
+com.heytap.pictorial
+com.heytap.music
+com.heytap.cloud
+com.nearme.instant.platform
+com.oppo.quicksearchbox
+com.coloros.karaoke
+com.oplus.omoji
+com.oplus.portrait
+com.oppo.operationManual
+com.redteamobile.roaming
+com.oppoex.afterservice
+com.coloros.aftersalesservice
+com.coloros.smartdrive
+com.coloros.childrenspace
+com.coloros.musiclink
+com.heytap.accessory
+com.heytap.colorfulengine
