@@ -1,0 +1,12 @@
+com.bbk.cloud
+com.ringclip
+com.vivo.minscreen
+com.vivo.website
+com.android.bbkmusic
+com.vivo.videoeditor
+com.vivo.website
+com.bbk.theme
+com.vivo.appstore
+com.vivo.pushservice
+com.bbk.cloud
+com.vivo.doubleinstance

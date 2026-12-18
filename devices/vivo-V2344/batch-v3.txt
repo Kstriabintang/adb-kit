@@ -1,0 +1,8 @@
+com.vivo.nps
+com.vivo.pushservice
+com.google.mainline.adservices
+com.google.mainline.telemetry
+com.google.android.ondevicepersonalization.services
+com.google.android.federatedcompute
+com.android.stk
+com.bbk.cloud

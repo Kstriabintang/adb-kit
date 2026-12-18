@@ -1,0 +1,4 @@
+com.heytap.themestore
+com.nearme.gamecenter
+com.heytap.market
+com.heytap.openid

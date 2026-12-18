@@ -1,0 +1,14 @@
+com.android.egg
+com.android.htmlviewer
+com.android.bips
+com.android.printspooler
+com.google.ar.core
+com.google.android.projection.gearhead
+com.google.android.apps.wellbeing
+com.google.android.apps.restore
+com.vivo.simplelauncher
+com.vivo.doubleinstance
+com.vivo.smartmultiwindow
+com.vivo.scanner
+com.android.VideoPlayer
+com.android.dynsystem
